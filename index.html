@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pudim Mania</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff9e6; /* Amarelo pastel suave */
+        }
+        header {
+            background-color: #ffeb99; /* Amarelo pastel mais forte */
+            color: #5c5c5c;
+            text-align: center;
+            padding: 10px 0;
+        }
+        nav {
+            background-color: #ffcc66; /* Amarelo mais forte para o menu */
+            overflow: hidden;
+            text-align: center; /* Centraliza os links */
+        }
+        nav a {
+            display: inline-block; /* Alinha os itens no centro */
+            color: white;
+            padding: 14px 20px;
+            text-align: center;
+            text-decoration: none;
+        }
+        nav a:hover {
+            background-color: #ffb84d; /* Um tom mais escuro para hover */
+            color: black;
+        }
+        .content {
+            padding: 20px;
+        }
+        .tab-content {
+            display: none;
+        }
+        .tab-content.active {
+            display: block;
+        }
+        .home-banner {
+            background-image: url('pudim.banner.jpg'); /* Substitua pela imagem de fundo desejada */
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+            border-radius: 5px;
+        }
+        .home-banner h2 {
+            font-size: 50px;
+            margin: 0;
+        }
+        .home-banner p {
+            font-size: 22px;
+            margin: 20px 0;
+        }
+        .home-banner a {
+            background-color: #ffeb99; /* Amarelo pastel */
+            color: #5c5c5c;
+            padding: 15px 30px;
+            text-decoration: none;
+            font-size: 18px;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+        .home-banner a:hover {
+            background-color: #ffcc66; /* Amarelo mais forte para o hover */
+        }
+        .card {
+            background-color: white;
+            border: 1px solid #ddd;
+            margin: 10px;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .card img {
+            width: 100%;
+            height: auto;
+            border-radius: 5px;
+        }
+        .card h3 {
+            color: #333;
+        }
+        .card p {
+            color: #555;
+        }
+        .info-section {
+            background-color: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            margin-top: 20px;
+        }
+        .product-details {
+            margin-top: 15px;
+        }
+        .product-details h4 {
+            color: #333;
+        }
+        .product-details ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .product-details ul li {
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Pudim Mania</h1>
+    <p>O melhor pudim da cidade, agora na sua casa!</p>
+</header>
+
+<nav>
+    <a href="javascript:void(0)" onclick="showTab('home')">Home</a>
+    <a href="javascript:void(0)" onclick="showTab('produtos')">Produtos</a>
+    <a href="javascript:void(0)" onclick="showTab('entrega')">Entrega</a>
+    <a href="javascript:void(0)" onclick="showTab('carrinho')">Carrinho</a>
+</nav>
+
+<div class="content">
+    <!-- Seção de Home -->
+    <div id="home" class="tab-content active">
+        <div class="home-banner">
+            <h2>Bem-vindo ao Pudim Mania!</h2>
+            <p>Descubra o sabor incrível dos nossos pudins feitos com ingredientes fresquinhos e muito carinho. Escolha o seu sabor favorito e receba na sua casa!</p>
+            <a href="javascript:void(0)" onclick="showTab('produtos')">Ver Produtos</a>
+        </div>
+    </div>
+
+    <!-- Seção de Produtos -->
+    <div id="produtos" class="tab-content">
+        <h2>Produtos</h2>
+        
+        <!-- Pudim de Leite Condensado -->
+        <div class="card">
+            <img src="pudim leite.webp" alt="Pudim de Leite Condensado">
+            <h3>Pudim de Leite Condensado</h3>
+            <p>Tradicional pudim de leite condensado com caramelo suave. O clássico que nunca sai de moda!</p>
+            
+            <div class="product-details">
+                <h4>Detalhes</h4>
+                <ul>
+                    <li><strong>Valor:</strong> R$ 18,00</li>
+                    <li><strong>Ingredientes:</strong> Leite condensado, ovos, açúcar, leite integral, essência de baunilha.</li>
+                    <li><strong>Descrição:</strong> Pudim clássico, cremoso e saboroso, coberto com uma camada de caramelo derretido. Ideal para qualquer ocasião.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Pudim de Chocolate -->
+        <div class="card">
+            <img src="pudim de chocolate.jpg" alt="Pudim de Chocolate">
+            <h3>Pudim de Chocolate</h3>
+            <p>Delicioso pudim de chocolate com um toque cremoso. Perfeito para os amantes de chocolate!</p>
+            
+            <div class="product-details">
+                <h4>Detalhes</h4>
+                <ul>
+                    <li><strong>Valor:</strong> R$ 22,00</li>
+                    <li><strong>Ingredientes:</strong> Chocolate meio amargo, leite condensado, ovos, leite integral, açúcar.</li>
+                    <li><strong>Descrição:</strong> Pudim de chocolate intenso e cremoso, com a suavidade do leite condensado e a riqueza do chocolate meio amargo.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Pudim de Coco -->
+        <div class="card">
+            <img src="pudim.coco.jpg" alt="Pudim de Coco">
+            <h3>Pudim de Coco</h3>
+            <p>Pudim suave com sabor de coco, uma experiência tropical e deliciosa para o seu paladar.</p>
+            
+            <div class="product-details">
+                <h4>Detalhes</h4>
+                <ul>
+                    <li><strong>Valor:</strong> R$ 20,00</li>
+                    <li><strong>Ingredientes:</strong> Coco ralado, leite condensado, ovos, leite integral, açúcar.</li>
+                    <li><strong>Descrição:</strong> Pudim cremoso com um leve toque de coco fresco, perfeito para quem ama sabores tropicais.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Pudim de Doce de Leite -->
+        <div class="card">
+            <img src="pudim doce.jpg" alt="Pudim de Doce de Leite">
+            <h3>Pudim de Doce de Leite</h3>
+            <p>Uma mistura irresistível de doce de leite e pudim, criando uma sobremesa incrível e saborosa.</p>
+            
+            <div class="product-details">
+                <h4>Detalhes</h4>
+                <ul>
+                    <li><strong>Valor:</strong> R$ 23,00</li>
+                    <li><strong>Ingredientes:</strong> Doce de leite, leite condensado, ovos, leite integral, açúcar.</li>
+                    <li><strong>Descrição:</strong> Pudim de doce de leite, com uma textura aveludada e sabor adocicado, ideal para quem adora sobremesas ricas e doces.</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Seção de Entrega -->
+    <div id="entrega" class="tab-content">
+        <h2>Entrega</h2>
+        <div class="info-section">
+            <h3>Como Funciona a Entrega?</h3>
+            <p>Fazemos entregas rápidas e seguras em toda a cidade. Seu pudim chega fresquinho em poucos minutos!</p>
+            <p>As entregas estão disponíveis das 10h às 22h todos os dias da semana.</p>
+        </div>
+        <div class="info-section">
+            <h3>Taxa de Entrega</h3>
+            <p>A taxa de entrega varia conforme a distância do seu endereço. Confira no momento do checkout para saber o valor exato.</p>
+        </div>
+    </div>
+
+    <!-- Seção de Carrinho -->
+    <div id="carrinho" class="tab-content">
+        <h2>Carrinho de Compras</h2>
+        <div class="info-section">
+            <h3>Seu Carrinho Está Vazio!</h3>
+            <p>Adicione pudins ao seu carrinho para fazer o pedido e saborear o melhor pudim da cidade.</p>
+        </div>
+        <div class="info-section">
+            <h3>Resumo do Pedido</h3>
+            <p>Depois de adicionar os pudins ao carrinho, você verá um resumo do seu pedido e poderá realizar o pagamento online de forma segura.</p>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Função para mostrar a aba selecionada
+    function showTab(tabName) {
+        // Esconde todas as abas
+        var tabs = document.querySelectorAll('.tab-content');
+        tabs.forEach(function(tab) {
+            tab.classList.remove('active');
+        });
+        
+        // Mostra a aba clicada
+        var activeTab = document.getElementById(tabName);
+        activeTab.classList.add('active');
+    }
+</script>
+
+</body>
+</html>
